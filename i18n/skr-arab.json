@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"generatemochaconfig-extensionname": "جنریٹ موکا کنفگ",
+	"generatemochaconfig-desc": "ہک سکرپٹ جیڑھا ہک JSON بݨیندے جیڑھا ساریاں فعال توسیعات کیتے Mocha ٹیسٹ چلاوݨ کیتے ورتیا ونڄ سڳدے"
+}
